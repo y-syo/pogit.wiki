@@ -14,7 +14,7 @@ Here is all the possible type (at time of commit) :
 - Work in progress: ``「🏗️」 wip``
 - Fix: ``「🔨」 fix``
 ###### The second section (subject):
-``(Cool feature):``
+``(Cool feature):``\
 Is for specifying the subject of the commit
 ###### The last section
 ``: added a very cool feature !``
