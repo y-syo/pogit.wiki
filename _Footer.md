@@ -1,0 +1,1 @@
+pogit is under the WTFPL License, main maintainer : @y-syo, @keyzox71, @sh-koh
