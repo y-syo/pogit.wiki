@@ -17,5 +17,5 @@ Here is all the possible type (at time of commit) :
 ``(Cool feature):``\
 Is for specifying the subject of the commit
 ###### The last section
-``: added a very cool feature !``
+``: added a very cool feature !``\
 Is for detailing what as been done on the commit
