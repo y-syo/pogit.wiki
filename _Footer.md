@@ -1,1 +1,1 @@
-pogit is under the WTFPL License, main maintainer : @y-syo, @keyzox71, @sh-koh
+pogit is under the WTFPL License, main maintainers : [@y-syo](https://github.com/y-syo), [@keyzox71](https://github.com/keyzox71), [@sh-koh](https://github.com/sh-koh)
